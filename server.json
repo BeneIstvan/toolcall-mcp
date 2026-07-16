@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.BeneIstvan/toolcall",
+  "name": "click.toolcall/toolcall",
   "title": "Toolcall",
-  "description": "30 pay-per-call APIs for AI agents (compliance, trade, safety, web, data). Priced in USDC on Base via x402; the calling client pays automatically.",
+  "description": "30 pay-per-call APIs for AI agents: compliance, trade, safety, web, data. USDC on Base via x402.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/BeneIstvan/toolcall-mcp",
